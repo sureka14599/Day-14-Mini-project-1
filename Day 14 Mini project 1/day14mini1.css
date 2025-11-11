@@ -1,0 +1,25 @@
+ body {
+   font-family: Arial, sans-serif;
+   padding: 20px;
+ }
+
+ #sentence {
+   font-size: 1.2em;
+   margin-bottom: 10px;
+ }
+
+ #inputArea {
+   width: 100%;
+   padding: 10px;
+   font-size: 1em;
+ }
+
+ #result {
+   margin-top: 15px;
+   font-weight: bold;
+ }
+
+ button {
+   padding: 10px 20px;
+   margin-top: 10px;
+ }
